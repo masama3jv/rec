@@ -1,0 +1,6 @@
+node_modules
+dist
+coverage
+.env
+vite.log
+npm-debug.log*
